@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 
 export default function App() {
-  // Tu número real de WhatsApp Business (ej. 593987654321)
-  const rumiLabsWhatsapp = "593999999999";
+
+  const rumiLabsWhatsapp = "593987348083";
 
   const [selectedCategory, setSelectedCategory] = useState("Todos");
   const [searchQuery, setSearchQuery] = useState("");
